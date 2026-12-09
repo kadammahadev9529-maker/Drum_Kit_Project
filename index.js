@@ -1,9 +1,5 @@
-// DRUM VALA PROJECT
 
-// Hame ab events add karana hai like click kare tab .'press' vali class lagani chahiye.
-
-//DETECTING BUTTON PRESS.
-var numberOfDrumButton = document.querySelectorAll(".drum").length  //class liyi kyo ki aur specific hota hai like agar "button" hi lete to agar bad me kahi aur button laga te to vaha pe click karane par event lag jata.
+var numberOfDrumButton = document.querySelectorAll(".drum").length  
 for (var i = 0; i < numberOfDrumButton; i++) {
 
     document.querySelectorAll(".drum")[i].addEventListener("click", function () { 
@@ -63,7 +59,7 @@ function playSound(key){
             break;
 
 
-        default:  // ye if-else ke 'else' jaisa hi hai.
+        default:  
             console.log(buttonInnerHtml)
             break;
         }
@@ -74,13 +70,8 @@ function addAnimation(currenyKey) {
     drumClass = document.querySelector("." + currenyKey);
     drumClass.classList.add("pressed");
 
-    setTimeout(function() {drumClass.classList.remove("pressed");}, 400);  //ye 1sec ke  bad remove class vala function chala dega.
+    setTimeout(function() {drumClass.classList.remove("pressed");}, 400);  
 }
-//Now upar ke function se 'pressed' class lag jayegi but 1 dosec bad hatani bhi to chahiye na taki lage button press huaa hai.
-// so delay add karo
-
-
-
 
 
 
